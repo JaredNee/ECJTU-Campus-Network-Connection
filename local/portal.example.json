@@ -1,0 +1,40 @@
+{
+  "_说明": [
+    "这是 local/portal.json 的公开模板，只演示字段结构。",
+    "把它复制成 local/portal.json，再把所有 EXAMPLE_ 值改成你自己学校的真实值。",
+    "模板里的地址使用 RFC 5737 的 192.0.2.0/24 文档地址段；",
+    "所有字段名、参数名和参数值都是明显虚构的占位符，不对应任何真实门户或学校。",
+    "真实配置包含本校网络信息，只能留在本地；.gitignore 已排除 local/portal.json。"
+  ],
+
+  "portal_url": "http://192.0.2.10/example-portal",
+  "portal_markers": ["EXAMPLE_LOGIN_PAGE_MARKER"],
+  "authenticated_markers": ["EXAMPLE_LOGGED_IN_MARKER"],
+  "allowed_hosts": [],
+  "campus_gateways": [],
+  "campus_subnets": [],
+  "auto_open_portal": true,
+  "auto_login": false,
+
+  "login": {
+    "url": "http://192.0.2.10:8080/example-auth",
+    "method": "POST",
+    "portal_page": "http://192.0.2.10/example-portal",
+    "client_ip_vars": ["EXAMPLE_IP_VAR", "EXAMPLE_ALT_IP_VAR"],
+    "username_field": "EXAMPLE_USER_FIELD",
+    "password_field": "EXAMPLE_PASSWORD_FIELD",
+    "username_prefix": "EXAMPLE_PREFIX:",
+    "username_suffix": "",
+    "allow_hosts": ["192.0.2.10"],
+    "query": {
+      "action": "EXAMPLE_LOGIN_ACTION",
+      "client_address": "{client_ip}",
+      "alt_address": "{client_ip}",
+      "static_example": "EXAMPLE_VALUE"
+    },
+    "form": {
+      "EXAMPLE_FIXED_FIELD": "EXAMPLE_FIXED_VALUE",
+      "remember": "0"
+    }
+  }
+}

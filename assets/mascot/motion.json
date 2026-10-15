@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "frameSize": [
+    88,
+    60
+  ],
+  "source": "claude-front.png",
+  "generator": "tools/generate_mascot_motion.py",
+  "description": "User-provided simplified Claude pixels, edited into original local frames.",
+  "states": {
+    "idle": {
+      "label": "空闲",
+      "description": "大部分时间安静站立，约每五秒轻轻眨一次眼。",
+      "loop": true,
+      "still": 0,
+      "frames": [
+        {
+          "file": "motion/idle_0.png",
+          "ms": 2400
+        },
+        {
+          "file": "motion/idle_1.png",
+          "ms": 80
+        },
+        {
+          "file": "motion/idle_2.png",
+          "ms": 130
+        },
+        {
+          "file": "motion/idle_3.png",
+          "ms": 220
+        },
+        {
+          "file": "motion/idle_4.png",
+          "ms": 2600
+        }
+      ]
+    },
+    "detecting": {
+      "label": "正在检测",
+      "description": "小幅左右打量的忙碌小跳步。",
+      "loop": true,
+      "still": 0,
+      "frames": [
+        {
+          "file": "motion/detecting_0.png",
+          "ms": 240
+        },
+        {
+          "file": "motion/detecting_1.png",
+          "ms": 180
+        },
+        {
+          "file": "motion/detecting_2.png",
+          "ms": 240
+        },
+        {
+          "file": "motion/detecting_3.png",
+          "ms": 180
+        }
+      ]
+    },
+    "connecting": {
+      "label": "正在连接",
+      "description": "专注地看着小笔记本工作，屏幕光标缓慢闪烁。",
+      "loop": true,
+      "still": 0,
+      "frames": [
+        {
+          "file": "motion/connecting_0.png",
+          "ms": 560
+        },
+        {
+          "file": "motion/connecting_1.png",
+          "ms": 260
+        },
+        {
+          "file": "motion/connecting_2.png",
+          "ms": 420
+        },
+        {
+          "file": "motion/connecting_3.png",
+          "ms": 240
+        }
+      ]
+    },
+    "success": {
+      "label": "连接成功",
+      "description": "一次性的小庆祝：开心弯眼、轻轻跳起、两颗像素星光。",
+      "loop": false,
+      "still": 0,
+      "frames": [
+        {
+          "file": "motion/success_0.png",
+          "ms": 160
+        },
+        {
+          "file": "motion/success_1.png",
+          "ms": 180
+        },
+        {
+          "file": "motion/success_2.png",
+          "ms": 260
+        },
+        {
+          "file": "motion/success_3.png",
+          "ms": 180
+        },
+        {
+          "file": "motion/success_4.png",
+          "ms": 260
+        }
+      ]
+    },
+    "waiting": {
+      "label": "等待网络",
+      "description": "低垂眼睛，以一秒多的节奏慢慢沉一口气，不急不躁。",
+      "loop": true,
+      "still": 0,
+      "frames": [
+        {
+          "file": "motion/waiting_0.png",
+          "ms": 1300
+        },
+        {
+          "file": "motion/waiting_1.png",
+          "ms": 1300
+        }
+      ]
+    }
+  }
+}

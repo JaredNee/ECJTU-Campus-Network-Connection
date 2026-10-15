@@ -1,0 +1,10 @@
+# ECJTU Campus Network Connection — runtime requirements
+#
+# Supported runtime: Windows 10/11 with Python 3.8+ (Tkinter included).
+# The application uses ONLY the Python standard library at runtime.
+# There are no third-party runtime packages to install.
+#
+# Optional developer tools (not needed to run or test the app):
+#   tools/generate_mascot_motion.py
+#   tools/render_mascot_preview.py
+# require Pillow; install it separately only if you want to regenerate art/previews.
